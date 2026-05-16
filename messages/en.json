@@ -1,0 +1,80 @@
+{
+  "Hero": {
+    "eyebrow": "100% Natural · Made in Morocco · Free of Chemicals",
+    "headline": "ALBA Hair Oil",
+    "subheadline": "Your hair's transformation starts with one oil. Rooted in Moroccan nature, backed by 13 powerful botanicals.",
+    "cta": "Order via WhatsApp",
+    "scroll": "Scroll to learn more",
+    "trust1": "100% Natural Ingredients",
+    "trust2": "Made in Morocco",
+    "trust3": "Cash on Delivery",
+    "trust4": "Fast Delivery 1–2 days"
+  },
+  "Success": {
+    "headline": "Your order is confirmed!",
+    "copy": "Thank you for choosing ALBA. Your bottle will be delivered within 1–2 business days in Morocco. Our team will contact you shortly to confirm your details."
+  },
+  "Problem": {
+    "sectionLabel": "The Problem",
+    "p1_title": "Hair loss & shedding",
+    "p1_desc": "Every time you brush your hair, more strands are left behind. You've tried product after product — nothing seems to stop it.",
+    "p2_title": "Dry, brittle, damaged hair",
+    "p2_desc": "Your ends split. Your hair breaks. No matter how much you condition it, it never feels truly nourished.",
+    "p3_title": "Scalp dryness & dandruff",
+    "p3_desc": "An itchy, flaky scalp that no shampoo seems to fix — it's embarrassing and exhausting to deal with every day.",
+    "transition": "ALBA was created for exactly this — a single, honest, natural oil that actually works."
+  },
+  "Value": {
+    "sectionLabel": "What You Get",
+    "t1_title": "15 Powerful Natural Ingredients",
+    "t1_desc": "See full ingredient breakdown below",
+    "t2_title": "Moroccan Heritage Formula",
+    "t2_desc": "Rooted in generations of Moroccan botanical knowledge. Not a lab formula — a living tradition",
+    "t3_title": "Full Hair Transformation",
+    "t3_desc": "Growth stimulation + scalp nourishment + frizz control + shine + breakage protection. One oil, all results",
+    "t4_title": "Results You Can See & Feel",
+    "t4_desc": "Softer hair after first uses. Reduced shedding in ~2 weeks. Healthier, fuller hair over time",
+    "framing": "Everything your hair needs. One bottle. One formula.",
+    "price1": "30ml bottle — 100 MAD",
+    "price2": "Pack of 3 bottles — 249 MAD (save 51 MAD)",
+    "payment": "Payment: Cash on Delivery",
+    "cta": "Order Now via WhatsApp"
+  },
+  "SocialProof": {
+    "sectionLabel": "What Customers Say",
+    "placeholder": "ALBA is new — and we're proud of it. Be among the first to try it and share your transformation.",
+    "cta": "Share your results on WhatsApp"
+  },
+  "Transformation": {
+    "sectionLabel": "Your Hair Journey with ALBA",
+    "s1_title": "Quick Win",
+    "s1_time": "After first uses",
+    "s1_desc": "Hair feels softer, smoother, more hydrated. Frizz visibly reduced.",
+    "s2_title": "Compound",
+    "s2_time": "Week 1–2",
+    "s2_desc": "Shine improves. Hair shedding starts to decrease. Scalp feels calmer and less dry.",
+    "s3_title": "Advantage",
+    "s3_time": "Week 3–4",
+    "s3_desc": "Noticeably less breakage. Scalp health improving. Hair looks fuller and healthier.",
+    "s4_title": "10x",
+    "s4_time": "Ongoing use",
+    "s4_desc": "Stronger, thicker, more resilient hair. A consistent ritual that protects your hair long-term.",
+    "howToTitle": "How to use",
+    "step1": "Apply a few drops to scalp and hair lengths",
+    "step2": "Massage gently for a few minutes",
+    "step3": "Leave for at least 30 minutes before washing (or overnight for deeper nourishment)",
+    "step4": "Wash as normal",
+    "step5": "Recommended: ~4 times per week"
+  },
+  "SecondaryCTA": {
+    "headline": "Still thinking about it? Your hair can't wait.",
+    "copy": "30ml of pure Moroccan nature. 100 MAD. Delivered to your door. No risk — pay on delivery.",
+    "cta": "Order on WhatsApp →"
+  },
+  "Footer": {
+    "tagline": "100% Natural · Made in Morocco",
+    "privacy": "Privacy Policy",
+    "return": "Return Policy",
+    "terms": "Terms & Conditions"
+  }
+}
